@@ -1,0 +1,112 @@
+Employees 1470, left 237 (16.1%)
+
+Factors ranked by gap between highest and lowest group (chi-square p-value):
+                 factor  spread  chi2_p        highest_group  highest_rate         lowest_group  lowest_rate
+                JobRole   0.373   0.000 Sales_Representative         0.398    Research_Director        0.025
+            tenure_band   0.268   0.000                  0-1         0.349                  11+        0.081
+               age_band   0.266   0.000                18-25         0.358                36-45        0.092
+               OverTime   0.201   0.000                  Yes         0.305                   No        0.104
+            income_band   0.189   0.000            Q1 lowest         0.293           Q4 highest        0.103
+        WorkLifeBalance   0.170   0.001                  Bad         0.312               Better        0.142
+         BusinessTravel   0.169   0.000    Travel_Frequently         0.249           Non-Travel        0.080
+       StockOptionLevel   0.168   0.000                    0         0.244                    2        0.076
+          MaritalStatus   0.154   0.000               Single         0.255             Divorced        0.101
+EnvironmentSatisfaction   0.119   0.000                  Low         0.254            Very_High        0.135
+        JobSatisfaction   0.115   0.001                  Low         0.228            Very_High        0.113
+              promo_gap   0.088   0.040            this year         0.189              3-5 yrs        0.101
+             Department   0.068   0.005                Sales         0.206 Research_Development        0.138
+                 Gender   0.022   0.291                 Male         0.170               Female        0.148
+
+OverTime
+          employees  left   rate
+OverTime                        
+No             1054   110  0.104
+Yes             416   127  0.305
+
+tenure_band
+             employees  left   rate
+tenure_band                        
+0-1                215    75  0.349
+2-3                255    47  0.184
+4-5                306    40  0.131
+6-10               448    55  0.123
+11+                246    20  0.081
+
+JobRole
+                           employees  left   rate
+JobRole                                          
+Healthcare_Representative        131     9  0.069
+Human_Resources                   52    12  0.231
+Laboratory_Technician            259    62  0.239
+Manager                          102     5  0.049
+Manufacturing_Director           145    10  0.069
+Research_Director                 80     2  0.025
+Research_Scientist               292    47  0.161
+Sales_Executive                  326    57  0.175
+Sales_Representative              83    33  0.398
+
+income_band
+             employees  left   rate
+income_band                        
+Q1 lowest          369   108  0.293
+Q2                 366    52  0.142
+Q3                 367    39  0.106
+Q4 highest         368    38  0.103
+
+BusinessTravel
+                   employees  left   rate
+BusinessTravel                           
+Non-Travel               150    12  0.080
+Travel_Frequently        277    69  0.249
+Travel_Rarely           1043   156  0.150
+
+promo_gap
+           employees  left   rate
+promo_gap                        
+this year        581   110  0.189
+1-2 yrs          516    76  0.147
+3-5 yrs          158    16  0.101
+6+ yrs           215    35  0.163
+
+Medians, leavers vs stayers (Mann-Whitney p):
+  Age                      32.0 vs     36.0   p = 5.304e-11
+  MonthlyIncome          3202.0 vs   5204.0   p = 2.951e-14
+  YearsAtCompany            3.0 vs      6.0   p = 2.916e-13
+  TotalWorkingYears         7.0 vs     10.0   p = 2.4e-14
+  DistanceFromHome          9.0 vs      7.0   p = 0.002387
+  YearsInCurrentRole        2.0 vs      3.0   p = 4.43e-12
+
+Logistic regression odds ratios (above 1 = more likely to leave; numeric columns per 1 std dev):
+OverTime_Yes                        5.43
+JobRole_Sales_Representative        5.10
+BusinessTravel_Travel_Frequently    3.43
+MaritalStatus_Single                3.05
+WorkLifeBalance_low                 2.98
+JobRole_Human_Resources             2.92
+EnvironmentSatisfaction_low         2.86
+JobRole_Laboratory_Technician       2.49
+...
+MonthlyIncome                     0.84
+JobRole_Manufacturing_Director    0.78
+Age                               0.66
+YearsAtCompany                    0.66
+JobRole_Research_Director         0.44
+Cross-validated AUC: 0.83
+
+Assumed cost of 237 leavers at 50% of annual pay: $6,807,246
+Overtime staff: 416 (28%) but 127 leavers (54%)
+
+Share of all leavers by tenure band:
+tenure_band
+0-1     0.316
+2-3     0.198
+4-5     0.169
+6-10    0.232
+11+     0.084
+
+Segments:
+  Overtime + first 2 years              104 employees,  53 left, rate 51%, share of all leavers 22%
+  Overtime + lowest income quartile     106 employees,  62 left, rate 58%, share of all leavers 26%
+  Sales Representative                   83 employees,  33 left, rate 40%, share of all leavers 14%
+  Overtime + travels frequently          86 employees,  36 left, rate 42%, share of all leavers 15%
+  No overtime, 4+ years                 728 employees,  55 left, rate 8%, share of all leavers 23%

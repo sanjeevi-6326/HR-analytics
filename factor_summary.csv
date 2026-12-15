@@ -1,0 +1,15 @@
+factor,spread,chi2_p,highest_group,highest_rate,lowest_group,lowest_rate
+JobRole,0.3726,0.0,Sales_Representative,0.3976,Research_Director,0.025
+tenure_band,0.2675,0.0,0-1,0.3488,11+,0.0813
+age_band,0.2658,0.0,18-25,0.3577,36-45,0.0919
+OverTime,0.2009,0.0,Yes,0.3053,No,0.1044
+income_band,0.1894,0.0,Q1 lowest,0.2927,Q4 highest,0.1033
+WorkLifeBalance,0.1703,0.001,Bad,0.3125,Better,0.1422
+BusinessTravel,0.1691,0.0,Travel_Frequently,0.2491,Non-Travel,0.08
+StockOptionLevel,0.1681,0.0,0,0.2441,2,0.0759
+MaritalStatus,0.1544,0.0,Single,0.2553,Divorced,0.1009
+EnvironmentSatisfaction,0.119,0.0001,Low,0.2535,Very_High,0.1345
+JobSatisfaction,0.1151,0.0006,Low,0.2284,Very_High,0.1133
+promo_gap,0.0881,0.0395,this year,0.1893,3-5 yrs,0.1013
+Department,0.0679,0.0045,Sales,0.2063,Research_Development,0.1384
+Gender,0.0221,0.2906,Male,0.1701,Female,0.148
